@@ -1,1 +1,1 @@
-https://github.com/VirgilClyne/GetSomeFries.wiki.git
+[wiki](https://github.com/VirgilClyne/GetSomeFries/wiki)
